@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Gurobi
+*.log
+
+# Arquivos gerados por testes e exemplos
+resultados/teste_rapido.csv
+n10_s1_*.json

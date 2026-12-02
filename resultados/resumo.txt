@@ -1,0 +1,24 @@
+== Execuções
+Total: 144; ótimo provado: 144; aprovadas pelo avaliador: 144
+Gap máximo: 0,0082%
+Tempo total: 13,6 min; maior tempo: 233,85 s
+
+== Tempo médio por carga máxima e bateria (s)
+Q = 5 kg, 4Ah: média 0,14 s, máximo 0,56 s
+Q = 5 kg, 8Ah: média 0,16 s, máximo 0,71 s
+Q = 10 kg, 4Ah: média 9,85 s, máximo 131,21 s
+Q = 10 kg, 8Ah: média 12,49 s, máximo 233,85 s
+
+== Várias entregas x 1 entrega por voo (objetivo distância)
+Q = 5 kg: redução da distância de 14,2% a 25,3% (média 20,4%); da energia de 10,6% a 21,9% (média 16,9%)
+Q = 10 kg: redução da distância de 36,5% a 56,2% (média 49,8%); da energia de 27,7% a 46,8% (média 40,1%)
+
+== Distância x energia
+Q = 5 kg, 4Ah: soluções diferentes em 2 de 18; energia extra média 0,06% (sem orientação 1,27%)
+Q = 5 kg, 8Ah: soluções diferentes em 6 de 18; energia extra média 0,42% (sem orientação 1,49%)
+Q = 10 kg, 4Ah: soluções diferentes em 13 de 18; energia extra média 0,64% (sem orientação 3,38%)
+Q = 10 kg, 8Ah: soluções diferentes em 14 de 18; energia extra média 1,07% (sem orientação 5,72%)
+
+== Bateria 8 Ah x 4 Ah (objetivo distância, mesmas instâncias)
+Q = 5 kg: a bateria de 8 Ah reduz a distância em 0,00% a 2,03% (média 0,15%); viagens em média 10,61 (4 Ah) e 10,44 (8 Ah); bateria usada na viagem mais exigente, em média, 78,6% (4 Ah) e 43,2% (8 Ah)
+Q = 10 kg: a bateria de 8 Ah reduz a distância em 0,00% a 9,65% (média 2,32%); viagens em média 5,39 (4 Ah) e 5,22 (8 Ah); bateria usada na viagem mais exigente, em média, 93,6% (4 Ah) e 52,2% (8 Ah)

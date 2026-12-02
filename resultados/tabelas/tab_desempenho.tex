@@ -1,0 +1,20 @@
+\begin{table}[ht]
+    \centering
+    \caption{Tamanho do modelo e tempo de solução (s) do PLIM por número de clientes ($n$) e carga máxima ($Q$). Cada célula de tempo resume 12 execuções (3 instâncias, 2 baterias e 2 objetivos); todas atingiram o ótimo provado.}
+    \label{tab:desempenho}
+    \footnotesize
+    \begin{tabular}{@{}rrrrrrr@{}}
+        \toprule
+        & & & \multicolumn{2}{c}{$Q = 5$~kg} & \multicolumn{2}{c}{$Q = 10$~kg} \\
+        \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+        $n$ & Variáveis & Restrições & Média & Máximo & Média & Máximo \\
+        \midrule
+        8 & 154 & 168 & 0,03 & 0,23 & 0,06 & 0,12 \\
+        10 & 232 & 250 & 0,03 & 0,07 & 0,19 & 0,51 \\
+        12 & 326 & 348 & 0,04 & 0,06 & 0,17 & 0,46 \\
+        15 & 497 & 525 & 0,15 & 0,48 & 0,66 & 1,70 \\
+        20 & 862 & 900 & 0,30 & 0,71 & 15,23 & 107,66 \\
+        25 & 1.327 & 1.375 & 0,35 & 0,69 & 50,70 & 233,85 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

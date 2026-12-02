@@ -1,0 +1,18 @@
+\begin{table}[ht]
+    \centering
+    \caption{Objetivo distância \textit{versus} objetivo energia. Energia extra: quanto a solução de menor distância gasta a mais que a de menor energia. Distância extra: quanto a solução de menor energia percorre a mais que a de menor distância. Sem orientação: energia extra da solução de menor distância antes de orientar cada viagem no sentido mais econômico. Cada linha resume 18 instâncias (6 tamanhos e 3 sementes).}
+    \label{tab:dist_energia}
+    \footnotesize
+    \begin{tabular}{@{}rlcrrrrr@{}}
+        \toprule
+        & & Soluções & \multicolumn{2}{c}{Energia extra (\%)} & \multicolumn{2}{c}{Distância extra (\%)} & Sem orientação \\
+        \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+        $Q$ (kg) & Bateria & diferentes & Média & Máximo & Média & Máximo & Média (\%) \\
+        \midrule
+        5 & 4~Ah & 2 de 18 & 0,06 & 0,52 & 0,03 & 0,48 & 1,27 \\
+        5 & 8~Ah & 6 de 18 & 0,42 & 2,11 & 0,19 & 2,07 & 1,49 \\
+        10 & 4~Ah & 13 de 18 & 0,64 & 3,22 & 0,87 & 5,21 & 3,38 \\
+        10 & 8~Ah & 14 de 18 & 1,07 & 4,07 & 1,48 & 5,39 & 5,72 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

@@ -18,6 +18,7 @@ O problema é resolvido de forma exata por um modelo de Programação Linear Int
 
 - Python 3
 - [Gurobi](https://www.gurobi.com/) (`gurobipy`)
+- [Matplotlib](https://matplotlib.org/) (figuras)
 
 ## Estrutura do projeto
 
@@ -31,6 +32,7 @@ O problema é resolvido de forma exata por um modelo de Programação Linear Int
 | `testar.py` | Validação: compara o PLIM com a força bruta |
 | `exemplo.py` | Exemplo de uso com 10 clientes |
 | `rodar_experimentos.py` | Experimentos computacionais completos, com saída em CSV |
+| `analisar_resultados.py` | Tabelas (LaTeX), figuras e resumo a partir dos resultados |
 
 ## Como rodar localmente
 
@@ -74,6 +76,28 @@ python rodar_experimentos.py            # experimento completo: 144 execuções
 O experimento completo combina 6 tamanhos (8 a 25 clientes), 3 instâncias por tamanho, 2 cargas máximas (5 e 10 kg), 2 baterias (4 e 8 Ah) e 2 objetivos (distância e energia), com tempo limite de 600 s por execução. Os resultados vão para `resultados/resultados.csv`, e a configuração do computador para `resultados/maquina.txt`. A execução pode ser interrompida e retomada.
 
 Para o objetivo distância, cada viagem é percorrida no sentido de menor energia (`orientar_viagens`), o que não altera a distância. A coluna `energia_bruta_J` registra a energia antes desse ajuste.
+
+Depois dos experimentos, o `analisar_resultados.py` gera as tabelas e as figuras do artigo:
+
+```bash
+python analisar_resultados.py
+```
+
+| Saída | Conteúdo |
+| --- | --- |
+| `resultados/tabelas/*.tex` | Tabelas em LaTeX: estudo de caso, desempenho, uma × várias entregas por voo e distância × energia |
+| `resultados/figuras/*.pdf` e `*.png` | Rotas de menor distância × menor energia e uso da bateria |
+| `resultados/resumo.txt` | Números citados no texto dos resultados |
+
+## Resultados
+
+As 144 execuções chegaram ao ótimo provado (gap máximo de 0,0082%), em 13,6 minutos no total, num Intel Core i7-10750H com 4 threads.
+
+- **Uma × várias entregas por voo:** com Q = 10 kg, várias entregas por voo reduziram a distância total em 49,8% e a energia em 40,1%, em média. Com Q = 5 kg, as reduções foram de 20,4% e 16,9%.
+- **Distância × energia:** conforme o cenário, a solução de menor distância gastou, em média, de 0,06% a 1,07% mais energia que a de menor energia. Sem orientar cada viagem no sentido mais econômico, essa diferença seria de 1,27% a 5,72%.
+- **Bateria:** passar de 4 Ah para 8 Ah reduziu a distância total em apenas 0,15% (Q = 5 kg) e 2,32% (Q = 10 kg), em média.
+
+![Rotas de menor distância e de menor energia](resultados/figuras/fig_rotas.png)
 
 ## Parâmetros
 

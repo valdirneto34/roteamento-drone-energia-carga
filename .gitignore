@@ -7,4 +7,4 @@ __pycache__/
 
 # Arquivos gerados por testes e exemplos
 resultados/teste_rapido.csv
-n10_s1_*.json
+/n10_s1_L3000_Q10_B319680.json

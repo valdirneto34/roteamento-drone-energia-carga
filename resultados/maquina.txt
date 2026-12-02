@@ -1,0 +1,8 @@
+Data: 01/12/2026 21:25
+Sistema: Windows-11-10.0.26300-SP0
+Processador: Intel64 Family 6 Model 165 Stepping 2, GenuineIntel
+Núcleos lógicos: 12
+Python: 3.14.10
+Gurobi: 14.0.0
+Threads usadas pelo Gurobi: 4
+Tempo limite por execução: 600 s
